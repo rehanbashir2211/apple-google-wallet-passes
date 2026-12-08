@@ -1,0 +1,14 @@
+config/wallet.json
+passes/
+server.json
+.cfconfig.json
+*.pkpass
+*.pem
+*.key
+*.p12
+*.cer
+*.crt
+service-account*.json
+.DS_Store
+Thumbs.db
+*.log

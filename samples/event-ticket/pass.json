@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.harborline.event",
+  "serialNumber": "HL-10001",
+  "teamIdentifier": "YOURTEAMID",
+  "organizationName": "Harborline",
+  "description": "Harborline Sessions ticket",
+  "foregroundColor": "rgb(255, 255, 255)",
+  "backgroundColor": "rgb(27, 58, 75)",
+  "labelColor": "rgb(255, 255, 255)",
+  "relevantDate": "2026-06-18T19:30:00-07:00",
+  "locations": [
+    {
+      "latitude": 37.7756,
+      "longitude": -122.3913,
+      "relevantText": "Pier 48"
+    }
+  ],
+  "barcodes": [
+    {
+      "message": "HL-10001",
+      "format": "PKBarcodeFormatQR",
+      "messageEncoding": "iso-8859-1",
+      "altText": "HL-10001"
+    }
+  ],
+  "eventTicket": {
+    "primaryFields": [
+      {
+        "key": "event",
+        "label": "EVENT",
+        "value": "Harborline Sessions"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "loc",
+        "label": "LOCATION",
+        "value": "Pier 48"
+      },
+      {
+        "key": "date",
+        "label": "DATE",
+        "value": "18 Jun 2026"
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "holder",
+        "label": "HOLDER",
+        "value": "Guest"
+      }
+    ],
+    "backFields": [
+      {
+        "key": "terms",
+        "label": "ENTRY",
+        "value": "Present this ticket at the door. The QR code admits one guest."
+      }
+    ]
+  }
+}

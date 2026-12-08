@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.harborline.staff",
+  "serialNumber": "STF-001",
+  "teamIdentifier": "YOURTEAMID",
+  "organizationName": "Harborline",
+  "description": "Staff credential",
+  "logoText": "Staff credential",
+  "foregroundColor": "rgb(255, 255, 255)",
+  "backgroundColor": "rgb(60, 65, 76)",
+  "labelColor": "rgb(255, 255, 255)",
+  "barcodes": [
+    {
+      "message": "STF-001",
+      "format": "PKBarcodeFormatQR",
+      "messageEncoding": "iso-8859-1",
+      "altText": "STF-001"
+    }
+  ],
+  "generic": {
+    "headerFields": [
+      {
+        "key": "staffNumber",
+        "label": "ID",
+        "value": "STF-001"
+      }
+    ],
+    "primaryFields": [
+      {
+        "key": "staffName",
+        "label": "NAME",
+        "value": "Avery Chen"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "jobTitle",
+        "label": "ROLE",
+        "value": "Door lead"
+      }
+    ],
+    "backFields": [
+      {
+        "key": "note",
+        "label": "NOTE",
+        "value": "This credential is valid only for the named holder."
+      }
+    ]
+  }
+}

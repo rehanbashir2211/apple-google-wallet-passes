@@ -1,0 +1,18 @@
+{
+  "issuerId": "YOUR_GOOGLE_ISSUER_ID",
+  "serviceAccountJsonPath": "C:/secrets/google-wallet-service-account.json",
+  "opensslPath": "C:/Program Files/Git/mingw64/bin/openssl.exe",
+  "wwdrCertPath": "C:/secrets/wwdr.pem",
+  "signerCertPath": "C:/secrets/pass-cert.pem",
+  "signerKeyPath": "C:/secrets/pass-key.pem",
+  "signerKeyPassword": "",
+  "outputDirectory": "",
+  "passTypeIdentifier": "pass.com.harborline.event",
+  "teamIdentifier": "YOURTEAMID",
+  "organizationName": "Harborline",
+  "hexBackgroundColor": "#1B3A4B",
+  "logoUri": "",
+  "origins": ["https://example.com"],
+  "webServiceURL": "",
+  "authenticationToken": ""
+}
